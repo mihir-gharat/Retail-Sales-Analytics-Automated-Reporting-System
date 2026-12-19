@@ -1,0 +1,32 @@
+
+# Environment variables and private credentials
+.env
+.env.*
+!.env.example
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large datasets - keep locally, do not upload
+/data/raw/
+/data/processed/
+
+# Logs
+logs/
+*.log
+
+# VS Code local settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
